@@ -1,4 +1,4 @@
-# 🎬 CineMatch — Content-Based Movie Recommender
+# 🎬 Content-Based Movie Recommender
 
 > *"Told you'd like it." A recommendation engine that reads a movie's DNA — genre, tagline, and plot — to find its closest on-screen relatives.*
 
@@ -109,7 +109,6 @@ print(recomendation("Jumanji"))
 | Text preprocessing | `nltk` (stopwords, `WordNetLemmatizer`), `re` |
 | Feature engineering | `scikit-learn` `TfidfVectorizer` |
 | Similarity search | `scikit-learn` `cosine_similarity` |
-| Model persistence | `joblib` |
 
 ## 🔭 Roadmap
 
@@ -121,11 +120,7 @@ print(recomendation("Jumanji"))
 
 ## 📊 Dataset
 
-Built on the [**Full TMDB Movies Metadata**](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset) dataset — 45,466 movies with genres, overviews, taglines, and audience ratings.
-
-## 📄 License
-
-Released under the [MIT License](LICENSE).
+Built on the [**Full TMDB Movies Metadata**](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset?select=movies_metadata.csv) dataset — 45,466 movies with genres, overviews, taglines, and audience ratings.
 
 ---
 
