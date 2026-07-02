@@ -4,9 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-TF--IDF%20%7C%20Cosine%20Similarity-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![NLTK](https://img.shields.io/badge/NLTK-NLP%20Preprocessing-154f3c)](https://www.nltk.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Wrangling-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
 
